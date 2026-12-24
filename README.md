@@ -6,7 +6,6 @@
 **Status:** Completed  
 **Date:** December 2026
 
-\---
 
 ## 📌 Problem Statement
 
