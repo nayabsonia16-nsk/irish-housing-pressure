@@ -176,6 +176,7 @@ Counted the rows after every step, and confirmed that all 26 counties appear in 
 * Small counties swing more from year to year. Leitrim had 415 sales in 2025
 * Average prices do not adjust for the size or type of home sold
 * Northern Ireland is not included, because these sources cover only the Republic
+* VAT on new apartments fell from 13.5% to 9% on 8 October 2025. This project uses 13.5% throughout, so some late-2025 prices may be slightly too high
 
 ---
 
